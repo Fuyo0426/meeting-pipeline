@@ -1,0 +1,8 @@
+# meeting-pipeline 依賴
+# 本 repo 故意極簡 — 只用 whisper CLI 和 ffmpeg 外部指令, Python 端零第三方依賴
+#
+# 安裝 whisper CLI (如尚未安裝):
+#   pip install -U openai-whisper
+#
+# 安裝 ffmpeg:
+#   winget install Gyan.FFmpeg
